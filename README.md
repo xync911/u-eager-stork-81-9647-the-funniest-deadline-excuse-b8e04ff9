@@ -1,0 +1,1 @@
+Deadline excuse one-liner for make.fun bounty u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9: "The deadline moved itself — I have timestamps, a calendar invite, and a screenshot of the deadline waving goodbye."
